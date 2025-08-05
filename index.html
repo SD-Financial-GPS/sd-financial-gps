@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SD Financial GPS</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #f4f4f4;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    header img.logo {
+      height: 80px;
+    }
+    .banner {
+      width: 100%;
+      max-height: 150px;
+      object-fit: cover;
+    }
+    .container {
+      padding: 20px;
+    }
+    .kontakt-forma {
+      max-width: 500px;
+      margin: auto;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0 20px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input[type="submit"] {
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background-color: #005fa3;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="SD Financial GPS logo" class="logo">
+</header>
+
+<img src="amra heder sa info png.png" alt="Header banner" class="banner">
+
+<div class="container">
+  <h1>Dobro došli u SD Financial GPS</h1>
+  <p><strong>Adresa:</strong> Kobilja Glava do br.18, 71320 Vogošća</p>
+  <p><strong>Telefon:</strong> +387 61 248 494</p>
+  <p><strong>Email:</strong> amrahindickadric@gmail.com, financialgps.ka@gmail.com</p>
+  <p><strong>Radno vrijeme:</strong> 09:00–16:00</p>
+  <p><strong>Vlasnica:</strong> Amra Kadrić</p>
+  <p><strong>ID:</strong> 4303556100001</p>
+  <p><strong>Banka:</strong> Union Banka 1028370000015464</p>
+
+  <h2>Naše usluge</h2>
+  <ul>
+    <li>Finansijsko savjetovanje</li>
+    <li>Porezno savjetovanje i planiranje</li>
+    <li>Vođenje knjiga</li>
+    <li>Računovodstvene i knjigovodstvene usluge za pravna i fizička lica</li>
+  </ul>
+
+  <h2>Kontakt forma</h2>
+  <form action="https://formspree.io/f/xvgqwwgk" method="POST" class="kontakt-forma">
+    <label for="ime">Ime i prezime:</label>
+    <input type="text" name="ime" id="ime" required>
+
+    <label for="email">Email adresa:</label>
+    <input type="email" name="email" id="email" required>
+
+    <label for="poruka">Poruka:</label>
+    <textarea name="poruka" id="poruka" rows="5" required></textarea>
+
+    <input type="submit" value="Pošalji">
+  </form>
+
+  <h2>Lokacija</h2>
+  <iframe src="https://www.google.com/maps?q=Kobilja+Glava+do+18+Vogošća&output=embed"></iframe>
+</div>
+
+</body>
+</html>
